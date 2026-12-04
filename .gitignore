@@ -1,0 +1,12 @@
+# Data files (download from Kaggle, see README)
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+.venv/
+
+# Power BI temporary files
+*.pbix.bak
